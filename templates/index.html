@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Price Monitoring System — UAS Automation</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #f8fafc; color: #0f172a; margin: 0; padding: 24px; }
+    .container { max-width: 1120px; margin: 0 auto; }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    .subtitle { color: #475569; margin-bottom: 20px; font-size: 14px; }
+    .flash { background: #e0f2fe; border: 1px solid #7dd3fc; color: #0c4a6e; padding: 10px 14px; border-radius: 8px; margin-bottom: 16px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; margin-bottom: 20px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 16px; box-shadow: 0 1px 2px rgba(0,0,0,0.03); }
+    .card h2 { margin-top: 0; font-size: 16px; }
+    input, select, button { width: 100%; padding: 8px 10px; margin: 6px 0; border-radius: 6px; border: 1px solid #cbd5e1; box-sizing: border-box; font-size: 14px; }
+    button { background: #0f172a; color: #fff; border: none; cursor: pointer; font-weight: 600; }
+    button:hover { background: #1e293b; }
+    .btn-row { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+    .btn-row form, .btn-row a { flex: 1; min-width: 160px; }
+    .btn-link { display: block; text-align: center; text-decoration: none; padding: 8px 10px; margin: 6px 0; border-radius: 6px; color: #fff; font-weight: 600; font-size: 14px; box-sizing: border-box; }
+    .btn-secondary { background: #2563eb; }
+    .btn-green { background: #059669; }
+    .btn-teal { background: #0d9488; }
+    .btn-slate { background: #475569; }
+    .btn-amber { background: #d97706; }
+    .btn-link:hover { opacity: 0.9; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; background: #fff; }
+    th, td { border: 1px solid #e2e8f0; padding: 8px 10px; text-align: left; }
+    th { background: #1e293b; color: #fff; }
+    .badge-ok { background: #dcfce7; color: #166534; padding: 2px 8px; border-radius: 999px; font-weight: 600; font-size: 12px; }
+    .badge-high { background: #fee2e2; color: #991b1b; padding: 2px 8px; border-radius: 999px; font-weight: 600; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Product Price Monitoring System</h1>
+    <div class="subtitle">UAS Automation Systems — Universitas Pelita Bangsa (SQLite • OpenPyXL • Google Sheets • Notifikasi • OCR)</div>
+
+    {% with messages = get_flashed_messages() %}
+      {% if messages %}
+        {% for m in messages %}
+          <div class="flash">{{ m }}</div>
+        {% endfor %}
+      {% endif %}
+    {% endwith %}
+
+    <div class="btn-row">
+      <form method="post" action="/scrape"><button class="btn-secondary" type="submit">1. Scrape & Preprocessing</button></form>
+      <form method="post" action="/export-excel"><button class="btn-green" type="submit">2. Export Excel (OpenPyXL)</button></form>
+      <form method="post" action="/sync-sheets"><button class="btn-amber" type="submit">3. Sync Google Sheets</button></form>
+      <form method="post" action="/backup"><button type="submit">4. Backup Data & DB</button></form>
+    </div>
+
+    <div class="btn-row">
+      <a class="btn-link btn-teal" href="{{ url_for('download_excel_route') }}">⬇ Download Excel (.xlsx)</a>
+      <a class="btn-link btn-slate" href="{{ url_for('download_csv_route') }}">⬇ Download CSV (.csv)</a>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Tambah Produk Manual (CRUD)</h2>
+        <form method="post" action="/add-product">
+          <input name="name" placeholder="Nama produk" required />
+          <input name="category" placeholder="Kategori (mis: Elektronik / Buku)" value="Umum" />
+          <input name="target_price" type="number" step="1" placeholder="Harga Target (Rp)" required />
+          <input name="current_price" type="number" step="1" placeholder="Harga Saat Ini (Rp)" required />
+          <button type="submit">Simpan ke SQLite</button>
+        </form>
+      </div>
+
+      <div class="card">
+        <h2>Upload Struk / Brosur (OCR)</h2>
+        <form method="post" action="/ocr" enctype="multipart/form-data">
+          <input name="product_name" placeholder="Nama produk pada struk" required />
+          <input name="target_price" type="number" step="1" placeholder="Harga Target (Rp)" value="500000" />
+          <input name="image" type="file" accept="image/*" required />
+          <button type="submit">Ekstrak Harga dengan OCR</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Riwayat & Perbandingan Harga (SQLite JOIN)</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>No</th>
+            <th>Nama Produk</th>
+            <th>Kategori</th>
+            <th>Harga (Rp)</th>
+            <th>Target (Rp)</th>
+            <th>Status</th>
+            <th>Sumber</th>
+            <th>Waktu Cek</th>
+            <th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for r in rows %}
+          <tr>
+            <td>{{ loop.index }}</td>
+            <td>{{ r.name }}</td>
+            <td>{{ r.category }}</td>
+            <td>Rp {{ "{:,.0f}".format(r.price).replace(",", ".") }}</td>
+            <td>Rp {{ "{:,.0f}".format(r.target_price).replace(",", ".") }}</td>
+            <td>
+              {% if r.target_price > 0 and r.price <= r.target_price %}
+                <span class="badge-ok">Di Bawah/Sesuai Target</span>
+              {% else %}
+                <span class="badge-high">Di Atas Target</span>
+              {% endif %}
+            </td>
+            <td>{{ r.source_type }}</td>
+            <td>{{ r.checked_at }}</td>
+            <td>
+              <form method="post" action="/delete-product/{{ r.product_id }}" style="margin:0;">
+                <button type="submit" style="background:#dc2626; padding:4px 8px; font-size:12px;">Hapus</button>
+              </form>
+            </td>
+          </tr>
+          {% else %}
+          <tr><td colspan="9" style="text-align:center; color:#64748b;">Belum ada data. Klik "Scrape & Preprocessing" atau tambah produk manual.</td></tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+  </div>
+</body>
+</html>

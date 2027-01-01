@@ -1,0 +1,67 @@
+[2027-01-01 08:01:12] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] A Light in the Attic Rp 1.035.400
+[2027-01-01 08:01:12] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Tipping the Velvet Rp 1.074.800
+[2027-01-01 08:01:12] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Soumission Rp 1.002.000
+[2027-01-01 08:01:12] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Sharp Objects Rp 956.400
+[2027-01-01 08:01:12] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Sapiens: A Brief History of Humankind Rp 1.084.600
+[2027-01-01 08:01:12] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] The Requiem Red Rp 453.000
+[2027-01-01 08:01:12] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] The Dirty Little Secrets of Getting Your Dream Job Rp 666.800
+[2027-01-01 08:01:12] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] The Coming Woman: A Novel Based on the Life of the Infamous Feminist. Victoria Woodhull Rp 358.600
+[2027-01-01 08:07:27] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Filosofi Teras Cetakan Ke-100 Softbox Rp 100.000
+[2027-01-01 08:07:27] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 50 to 20: Pesan dari Paruh Perjalanan (Henry Manampiring) Rp 71.200
+[2027-01-01 08:07:27] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 7 Kebiasaan Orang Yang Nyebelin Banget Henry Manampiring Rp 78.400
+[2027-01-01 08:07:27] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 20 Tahun Cerpen Pilihan Kompas Rp 76.000
+[2027-01-01 08:07:27] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Kaus Lengan Pendek - Seri Family Friendly Media Vol.3 Rp 149.000
+[2027-01-01 08:07:27] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Lanyard Animal - Seri Family Friendly Media Vol.3 Rp 49.000
+[2027-01-01 08:09:46] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Filosofi Teras Cetakan Ke-100 Softbox Rp 100.000
+[2027-01-01 08:09:46] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 50 to 20: Pesan dari Paruh Perjalanan (Henry Manampiring) Rp 71.200
+[2027-01-01 08:09:46] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 7 Kebiasaan Orang Yang Nyebelin Banget Henry Manampiring Rp 78.400
+[2027-01-01 08:09:46] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 20 Tahun Cerpen Pilihan Kompas Rp 76.000
+[2027-01-01 08:09:46] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Kaus Lengan Pendek - Seri Family Friendly Media Vol.3 Rp 149.000
+[2027-01-01 08:09:46] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Lanyard Animal - Seri Family Friendly Media Vol.3 Rp 49.000
+[2027-01-01 08:12:59] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Filosofi Teras Cetakan Ke-100 Softbox Rp 100.000
+[2027-01-01 08:12:59] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 50 to 20: Pesan dari Paruh Perjalanan (Henry Manampiring) Rp 71.200
+[2027-01-01 08:12:59] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 7 Kebiasaan Orang Yang Nyebelin Banget Henry Manampiring Rp 78.400
+[2027-01-01 08:12:59] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 20 Tahun Cerpen Pilihan Kompas Rp 76.000
+[2027-01-01 08:12:59] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Kaus Lengan Pendek - Seri Family Friendly Media Vol.3 Rp 149.000
+[2027-01-01 08:12:59] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Lanyard Animal - Seri Family Friendly Media Vol.3 Rp 49.000
+[2027-01-01 08:13:03] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Filosofi Teras Cetakan Ke-100 Softbox Rp 100.000
+[2027-01-01 08:13:03] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 50 to 20: Pesan dari Paruh Perjalanan (Henry Manampiring) Rp 71.200
+[2027-01-01 08:13:03] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 7 Kebiasaan Orang Yang Nyebelin Banget Henry Manampiring Rp 78.400
+[2027-01-01 08:13:03] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 20 Tahun Cerpen Pilihan Kompas Rp 76.000
+[2027-01-01 08:13:03] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Kaus Lengan Pendek - Seri Family Friendly Media Vol.3 Rp 149.000
+[2027-01-01 08:13:03] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Lanyard Animal - Seri Family Friendly Media Vol.3 Rp 49.000
+[2027-01-01 09:35:16] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Mouse Wireless Logitech Rp 175.000
+[2027-01-01 09:41:35] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Filosofi Teras Cetakan Ke-100 Softbox Rp 100.000
+[2027-01-01 09:41:35] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 50 to 20: Pesan dari Paruh Perjalanan (Henry Manampiring) Rp 71.200
+[2027-01-01 09:41:35] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 7 Kebiasaan Orang Yang Nyebelin Banget Henry Manampiring Rp 78.400
+[2027-01-01 09:41:35] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 20 Tahun Cerpen Pilihan Kompas Rp 76.000
+[2027-01-01 09:41:35] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Kaus Lengan Pendek - Seri Family Friendly Media Vol.3 Rp 149.000
+[2027-01-01 09:41:35] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Lanyard Animal - Seri Family Friendly Media Vol.3 Rp 49.000
+[2027-01-01 09:44:12] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Filosofi Teras Cetakan Ke-100 Softbox Rp 100.000
+[2027-01-01 09:44:12] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 50 to 20: Pesan dari Paruh Perjalanan (Henry Manampiring) Rp 71.200
+[2027-01-01 09:44:12] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 7 Kebiasaan Orang Yang Nyebelin Banget Henry Manampiring Rp 78.400
+[2027-01-01 09:44:12] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 20 Tahun Cerpen Pilihan Kompas Rp 76.000
+[2027-01-01 09:44:12] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Kaus Lengan Pendek - Seri Family Friendly Media Vol.3 Rp 149.000
+[2027-01-01 09:44:12] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Lanyard Animal - Seri Family Friendly Media Vol.3 Rp 49.000
+[2027-01-01 09:45:30] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Mouse Wireless Logitech Rp 175.000
+[2027-01-01 09:46:49] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] mouse wireless logitech Rp 175.000
+[2027-01-01 09:53:56] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] mouse wireless logitech Rp 160.000
+[2027-01-01 09:55:21] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] TOKO SUMBER MAKMUR Rp 175.000
+[2027-01-01 18:45:29] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Filosofi Teras Cetakan Ke-100 Softbox Rp 100.000
+[2027-01-01 18:45:29] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 50 to 20: Pesan dari Paruh Perjalanan (Henry Manampiring) Rp 71.200
+[2027-01-01 18:45:29] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 7 Kebiasaan Orang Yang Nyebelin Banget Henry Manampiring Rp 78.400
+[2027-01-01 18:45:29] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 20 Tahun Cerpen Pilihan Kompas Rp 76.000
+[2027-01-01 18:45:29] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Kaus Lengan Pendek - Seri Family Friendly Media Vol.3 Rp 149.000
+[2027-01-01 18:45:29] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Lanyard Animal - Seri Family Friendly Media Vol.3 Rp 49.000
+[2027-01-01 18:51:04] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Filosofi Teras Cetakan Ke-100 Softbox Rp 100.000
+[2027-01-01 18:51:04] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 50 to 20: Pesan dari Paruh Perjalanan (Henry Manampiring) Rp 71.200
+[2027-01-01 18:51:04] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 7 Kebiasaan Orang Yang Nyebelin Banget Henry Manampiring Rp 78.400
+[2027-01-01 18:51:04] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 20 Tahun Cerpen Pilihan Kompas Rp 76.000
+[2027-01-01 18:51:04] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Kaus Lengan Pendek - Seri Family Friendly Media Vol.3 Rp 149.000
+[2027-01-01 18:51:04] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Lanyard Animal - Seri Family Friendly Media Vol.3 Rp 49.000
+[2027-01-01 18:53:38] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Filosofi Teras Cetakan Ke-100 Softbox Rp 100.000
+[2027-01-01 18:53:38] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 50 to 20: Pesan dari Paruh Perjalanan (Henry Manampiring) Rp 71.200
+[2027-01-01 18:53:38] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 7 Kebiasaan Orang Yang Nyebelin Banget Henry Manampiring Rp 78.400
+[2027-01-01 18:53:38] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] 20 Tahun Cerpen Pilihan Kompas Rp 76.000
+[2027-01-01 18:53:38] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Kaus Lengan Pendek - Seri Family Friendly Media Vol.3 Rp 149.000
+[2027-01-01 18:53:38] SIMULASI EMAIL (SMTP belum diset di .env) -> [ALERT HARGA] Lanyard Animal - Seri Family Friendly Media Vol.3 Rp 49.000
